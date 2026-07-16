@@ -1,0 +1,77 @@
+============================================================
+ESTATÍSTICAS DE AUTOCORRELAÇÃO ESPACIAL — Trabalho 1
+Prevalência de excesso de peso infantojuvenil, MA, 2023
+(Resultado reprodutível: seed=42, permutações=9999)
+============================================================
+
+Municípios incluídos: 217 (n >= 100 acomp.)
+Matriz de vizinhança: Queen (contiguidade)
+Transformação dos pesos: por linha (row-standardized)
+Semente aleatória (numpy): 42
+Nº de permutações: 9999
+
+--- Moran I global ---
+  I = 0.2665
+  E[I] = -0.004630
+  z-score = 6.0351
+  p-valor (pseudo) = 0.000100
+
+--- Clusters LISA (p < 0,05) ---
+  Alto-Alto: 25 municípios
+  Alto-Baixo: 6 municípios
+  Baixo-Alto: 1 municípios
+  Baixo-Baixo: 24 municípios
+
+--- Municípios Alto-Alto (25) ---
+  Bom Lugar: 23.28% (p=0.0012)
+  São Bernardo: 22.30% (p=0.0024)
+  Santana do Maranhão: 25.87% (p=0.0025)
+  Vitorino Freire: 23.25% (p=0.0045)
+  Olho DÁgua das Cunhãs: 24.62% (p=0.0051)
+  Igarapé Grande: 22.81% (p=0.0061)
+  Tutóia: 22.90% (p=0.0065)
+  Araioses: 24.02% (p=0.0102)
+  Graça Aranha: 24.88% (p=0.0107)
+  Paulo Ramos: 22.55% (p=0.0108)
+  Lago do Junco: 23.43% (p=0.0118)
+  Água Doce do Maranhão: 24.80% (p=0.0121)
+  Paulino Neves: 22.68% (p=0.0128)
+  Peri Mirim: 21.17% (p=0.0201)
+  Brejo de Areia: 26.88% (p=0.0209)
+  Lago Verde: 21.24% (p=0.0231)
+  Trizidela do Vale: 20.61% (p=0.0234)
+  Altamira do Maranhão: 25.65% (p=0.0244)
+  Pinheiro: 21.60% (p=0.0259)
+  São Domingos do Maranhão: 26.01% (p=0.0263)
+  Poção de Pedras: 23.54% (p=0.0303)
+  São Luís Gonzaga do Maranhão: 24.19% (p=0.0343)
+  Bacabal: 31.79% (p=0.0366)
+  Santa Quitéria do Maranhão: 24.48% (p=0.0406)
+  Lago dos Rodrigues: 25.72% (p=0.0462)
+
+--- Municípios Baixo-Baixo (24) ---
+  Caxias: 18.09% (p=0.0001)
+  Coroatá: 18.77% (p=0.0008)
+  Arari: 18.57% (p=0.0015)
+  Lagoa do Mato: 16.36% (p=0.0025)
+  São João dos Patos: 18.24% (p=0.0026)
+  Parnarama: 17.66% (p=0.0027)
+  Timbiras: 19.53% (p=0.0036)
+  Capinzal do Norte: 19.48% (p=0.0046)
+  São João do Soter: 15.36% (p=0.0050)
+  Chapadinha: 19.38% (p=0.0060)
+  Buriti Bravo: 16.20% (p=0.0075)
+  Passagem Franca: 14.67% (p=0.0098)
+  Barão de Grajaú: 20.02% (p=0.0115)
+  São Francisco do Maranhão: 19.64% (p=0.0120)
+  Matões do Norte: 18.19% (p=0.0158)
+  Aldeias Altas: 14.03% (p=0.0187)
+  Sucupira do Riachão: 13.88% (p=0.0248)
+  Viana: 18.21% (p=0.0282)
+  Vargem Grande: 17.80% (p=0.0300)
+  Cantanhede: 18.31% (p=0.0307)
+  Itapecuru Mirim: 19.02% (p=0.0346)
+  Codó: 9.21% (p=0.0350)
+  Vitória do Mearim: 17.05% (p=0.0356)
+  Senador Alexandre Costa: 19.40% (p=0.0407)
+============================================================

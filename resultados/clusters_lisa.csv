@@ -1,0 +1,218 @@
+code_muni;name_muni;prev_pct;cluster;lisa_q;lisa_p
+2103000;Caxias;18.086391783718472;Baixo-Baixo;3;0.0001
+2100204;Alcântara;22.136836886465048;Alto-Baixo;4;0.0001
+2103604;Coroatá;18.77409043903356;Baixo-Baixo;3;0.0008
+2102077;Bom Lugar;23.27868852459016;Alto-Alto;1;0.0012
+2100105;Afonso Cunha;21.055495103373232;Alto-Baixo;4;0.0014
+2101004;Arari;18.57433118862174;Baixo-Baixo;3;0.0015
+2110609;São Bernardo;22.304223042230426;Alto-Alto;1;0.0024
+2105922;Lagoa do Mato;16.357504215851602;Baixo-Baixo;3;0.0025
+2110237;Santana do Maranhão;25.86793737236215;Alto-Alto;1;0.0025
+2111102;São João dos Patos;18.2363315696649;Baixo-Baixo;3;0.0026
+2107803;Parnarama;17.66416283014296;Baixo-Baixo;3;0.0027
+2112100;Timbiras;19.525222551928785;Baixo-Baixo;3;0.0036
+2113009;Vitorino Freire;23.24605236857885;Alto-Alto;1;0.0045
+2102754;Capinzal do Norte;19.47659788626069;Baixo-Baixo;3;0.0046
+2111078;São João do Soter;15.357051446122345;Baixo-Baixo;3;0.005
+2107407;Olho DÁgua das Cunhãs;24.62437395659432;Alto-Alto;1;0.0051
+2103208;Chapadinha;19.37888198757764;Baixo-Baixo;3;0.006
+2105203;Igarapé Grande;22.80701754385965;Alto-Alto;1;0.0061
+2112506;Tutóia;22.90488754868702;Alto-Alto;1;0.0065
+2102309;Buriti Bravo;16.197704553868938;Baixo-Baixo;3;0.0075
+2107902;Passagem Franca;14.668989547038327;Baixo-Baixo;3;0.0098
+2100907;Araioses;24.01667572956317;Alto-Alto;1;0.0102
+2104701;Graça Aranha;24.87899322362052;Alto-Alto;1;0.0107
+2108108;Paulo Ramos;22.550629447181173;Alto-Alto;1;0.0108
+2101509;Barão de Grajaú;20.022164758034723;Baixo-Baixo;3;0.0115
+2105807;Lago do Junco;23.43462246777164;Alto-Alto;1;0.0118
+2110906;São Francisco do Maranhão;19.642857142857142;Baixo-Baixo;3;0.012
+2100154;Água Doce do Maranhão;24.80314960629921;Alto-Alto;1;0.0121
+2108058;Paulino Neves;22.68370607028754;Alto-Alto;1;0.0128
+2106631;Matões do Norte;18.18815331010453;Baixo-Baixo;3;0.0158
+2100303;Aldeias Altas;14.028944911297852;Baixo-Baixo;3;0.0187
+2108405;Peri Mirim;21.168274383708468;Alto-Alto;1;0.0201
+2102150;Brejo de Areia;26.88451541032306;Alto-Alto;1;0.0209
+2103406;Coelho Neto;20.60055865921788;Alto-Baixo;4;0.0218
+2105906;Lago Verde;21.2406015037594;Alto-Alto;1;0.0231
+2112233;Trizidela do Vale;20.610349402919063;Alto-Alto;1;0.0234
+2100402;Altamira do Maranhão;25.650557620817843;Alto-Alto;1;0.0244
+2111953;Sucupira do Riachão;13.882063882063882;Baixo-Baixo;3;0.0248
+2108603;Pinheiro;21.599653191719952;Alto-Alto;1;0.0259
+2110708;São Domingos do Maranhão;26.007272727272728;Alto-Alto;1;0.0263
+2112803;Viana;18.207871608712267;Baixo-Baixo;3;0.0282
+2112704;Vargem Grande;17.79525459877366;Baixo-Baixo;3;0.03
+2108900;Poção de Pedras;23.535791757049893;Alto-Alto;1;0.0303
+2102705;Cantanhede;18.310746927198235;Baixo-Baixo;3;0.0307
+2110203;Santa Rita;21.26220886551465;Alto-Baixo;4;0.0322
+2111409;São Luís Gonzaga do Maranhão;24.18628808864266;Alto-Alto;1;0.0343
+2105401;Itapecuru Mirim;19.02024291497976;Baixo-Baixo;3;0.0346
+2103307;Codó;9.20531344674901;Baixo-Baixo;3;0.035
+2112902;Vitória do Mearim;17.048503611971103;Baixo-Baixo;3;0.0356
+2101202;Bacabal;31.794617499887305;Alto-Alto;1;0.0366
+2110104;Santa Quitéria do Maranhão;24.47612875351048;Alto-Alto;1;0.0406
+2111748;Senador Alexandre Costa;19.404715887127946;Baixo-Baixo;3;0.0407
+2107001;Montes Altos;21.7206585236325;Alto-Baixo;4;0.0415
+2104503;Governador Archer;20.930232558139537;Alto-Baixo;4;0.044
+2111250;São José dos Basílios;18.103008669046403;Baixo-Alto;2;0.0451
+2105948;Lago dos Rodrigues;25.72222222222222;Alto-Alto;1;0.0462
+2108207;Pedreiras;23.006512937863054;Não significativo;1;0.0535
+2107704;Paraibano;20.599078341013826;Não significativo;4;0.0542
+2100709;Anajatuba;19.10513313203404;Não significativo;3;0.0549
+2102507;Cajari;15.619967793880836;Não significativo;3;0.055
+2111722;Satubinha;20.33997655334115;Não significativo;1;0.0563
+2109056;Porto Rico do Maranhão;21.451355661881976;Não significativo;4;0.057
+2104206;Fortuna;17.46565741519484;Não significativo;2;0.0636
+2110005;Santa Luzia;22.393133338998894;Não significativo;1;0.0647
+2111532;São Pedro da Água Branca;22.89890377588307;Não significativo;4;0.0653
+2101939;Bernardo do Mearim;23.50597609561753;Não significativo;1;0.0676
+2111607;São Raimundo das Mangabeiras;18.87254901960784;Não significativo;2;0.0731
+2112209;Timon;18.71885476125759;Não significativo;3;0.0741
+2106300;Magalhães de Almeida;21.763727121464225;Não significativo;1;0.0764
+2111003;São João Batista;19.120458891013385;Não significativo;3;0.0767
+2102556;Campestre do Maranhão;19.409124906507103;Não significativo;3;0.0778
+2105708;Lago da Pedra;19.362186788154897;Não significativo;2;0.0801
+2109908;Santa Inês;20.5584612788932;Não significativo;1;0.085
+2101707;Barreirinhas;24.5346869712352;Não significativo;1;0.0872
+2109270;Presidente Sarney;17.797356828193834;Não significativo;2;0.089
+2108454;Peritoró;12.934590453741896;Não significativo;3;0.0894
+2107258;Nova Colinas;19.18876755070203;Não significativo;2;0.0902
+2107605;Palmeirândia;26.222935044105853;Não significativo;1;0.0905
+2109106;Presidente Dutra;21.085950815680544;Não significativo;1;0.0906
+2106375;Maranhãozinho;23.27150084317032;Não significativo;4;0.0925
+2110278;Santo Amaro do Maranhão;19.5310089478556;Não significativo;2;0.096
+2104602;Governador Eugênio Barros;18.98148148148148;Não significativo;2;0.0962
+2106607;Matões;16.960136952800195;Não significativo;3;0.0969
+2108801;Pirapemas;17.23205506391347;Não significativo;3;0.0971
+2101806;Benedito Leite;22.808764940239044;Não significativo;4;0.0998
+2103125;Central do Maranhão;19.755469755469758;Não significativo;2;0.1009
+2103257;Cidelândia;22.173089071383448;Não significativo;4;0.102
+2106755;Miranda do Norte;17.218071860547848;Não significativo;3;0.1038
+2110302;Santo Antônio dos Lopes;23.548272176701104;Não significativo;4;0.1088
+2107209;Nina Rodrigues;18.58837846060237;Não significativo;3;0.1094
+2103802;Dom Pedro;23.18796068796069;Não significativo;4;0.1095
+2105658;Junco do Maranhão;23.361344537815125;Não significativo;4;0.1098
+2109809;Santa Helena;26.88882892606584;Não significativo;4;0.1131
+2100832;Apicum-Açu;18.97448600445876;Não significativo;3;0.1174
+2112852;Vila Nova dos Martírios;16.412213740458014;Não significativo;2;0.1232
+2104628;Governador Luiz Rocha;31.716971796140523;Não significativo;1;0.1255
+2108306;Penalva;16.536243822075782;Não significativo;3;0.1287
+2111052;São João do Paraíso;19.33424532603739;Não significativo;3;0.1299
+2101970;Boa Vista do Gurupi;15.64245810055866;Não significativo;2;0.1301
+2108009;Pastos Bons;20.245398773006134;Não significativo;4;0.135
+2104404;Gonçalves Dias;19.90521327014218;Não significativo;3;0.1365
+2104909;Guimarães;16.168478260869566;Não significativo;3;0.1379
+2105989;Lajeado Novo;17.656129529683884;Não significativo;3;0.1389
+2109759;Santa Filomena do Maranhão;21.19446467589221;Não significativo;1;0.1415
+2112308;Tuntum;18.91891891891892;Não significativo;2;0.1425
+2107456;Olinda Nova do Maranhão;20.17241379310345;Não significativo;3;0.1456
+2100436;Alto Alegre do Maranhão;20.7088255733148;Não significativo;1;0.1488
+2111789;Serrano do Maranhão;19.78527607361963;Não significativo;2;0.1492
+2100873;Araguanã;18.423645320197043;Não significativo;2;0.1601
+2110039;Santa Luzia do Paruá;20.653489310205728;Não significativo;1;0.1648
+2102036;Bom Jesus das Selvas;20.64953950557441;Não significativo;4;0.1683
+2106904;Monção;21.70580964153276;Não significativo;4;0.1746
+2107357;Nova Olinda do Maranhão;19.558457711442784;Não significativo;2;0.1784
+2104008;Esperantinópolis;21.02747909199522;Não significativo;1;0.1817
+2110401;São Benedito do Rio Preto;17.8343949044586;Não significativo;3;0.1836
+2105609;Joselândia;22.078544061302683;Não significativo;1;0.1948
+2111763;Senador La Rocque;20.165537998495108;Não significativo;3;0.1952
+2107506;Paço do Lumiar;21.91304347826087;Não significativo;1;0.2017
+2104552;Governador Edison Lobão;19.1377245508982;Não significativo;3;0.2025
+2105500;João Lisboa;19.86899563318777;Não significativo;3;0.2046
+2106672;Milagres do Maranhão;22.911694510739856;Não significativo;1;0.2066
+2101251;Bacabeira;19.17304747320061;Não significativo;3;0.2078
+2100550;Amapá do Maranhão;18.803945745992603;Não significativo;2;0.2085
+2100808;Anapurus;21.30194710839872;Não significativo;1;0.2152
+2104677;Governador Nunes Freire;17.47723309436156;Não significativo;3;0.216
+2109239;Presidente Médici;16.930835734870318;Não significativo;2;0.2229
+2106102;Loreto;21.220723917672107;Não significativo;1;0.2241
+2103174;Centro Novo do Maranhão;19.41872427983539;Não significativo;2;0.2288
+2111300;São Luís;20.70949060548219;Não significativo;4;0.2328
+2111201;São José de Ribamar;21.006682474671265;Não significativo;1;0.2341
+2103109;Cedral;17.424242424242426;Não significativo;3;0.236
+2102804;Carolina;20.68279748094133;Não significativo;1;0.2428
+2101301;Bacuri;20.24620220010477;Não significativo;4;0.2435
+2101731;Belágua;17.575757575757574;Não significativo;2;0.2441
+2103505;Colinas;19.812709030100333;Não significativo;3;0.2447
+2106201;Luís Domingues;20.815138282387192;Não significativo;1;0.2469
+2110807;São Félix de Balsas;19.37984496124031;Não significativo;2;0.2499
+2106508;Matinha;19.07290177659792;Não significativo;3;0.2573
+2109452;Raposa;22.65288544358312;Não significativo;1;0.2617
+2107100;Morros;20.89761570827489;Não significativo;4;0.2617
+2103554;Conceição do Lago-Açu;14.907749077490775;Não significativo;3;0.2635
+2104081;Fernando Falcão;19.91388589881593;Não significativo;2;0.2638
+2106326;Maracaçumé;20.178571428571427;Não significativo;3;0.2658
+2111573;São Pedro dos Crentes;18.424396442185515;Não significativo;2;0.2797
+2105450;Jatobá;23.49726775956284;Não significativo;1;0.2838
+2103752;Davinópolis;19.094036697247702;Não significativo;3;0.2854
+2109007;Porto Franco;19.50711558486637;Não significativo;3;0.2869
+2103901;Duque Bacelar;17.087608524072614;Não significativo;3;0.2873
+2109551;Ribamar Fiquene;16.63685152057245;Não significativo;3;0.2913
+2111805;Sítio Novo;17.198335644937586;Não significativo;3;0.2921
+2111706;São Vicente Ferrer;18.535911602209943;Não significativo;3;0.2928
+2104057;Estreito;21.371043266529316;Não significativo;4;0.3026
+2100600;Amarante do Maranhão;18.261605160198798;Não significativo;3;0.3077
+2104073;Feira Nova do Maranhão;22.16599190283401;Não significativo;1;0.3078
+2105427;Itinga do Maranhão;19.875776397515526;Não significativo;3;0.3124
+2104651;Governador Newton Bello;22.173702086365843;Não significativo;1;0.3132
+2102374;Cachoeira Grande;25.530073561228907;Não significativo;4;0.3161
+2105153;Igarapé do Meio;18.5709687801738;Não significativo;3;0.3162
+2111672;São Roberto;21.242603550295858;Não significativo;1;0.3174
+2101905;Bequimão;24.295432458697764;Não significativo;1;0.3315
+2102358;Buritirana;20.160280490859;Não significativo;3;0.3381
+2105351;Itaipava do Grajaú;19.057307561885384;Não significativo;2;0.3412
+2108702;Pio XII;22.0816423967534;Não significativo;4;0.3439
+2104800;Grajaú;19.778212654924985;Não significativo;2;0.3448
+2102606;Cândido Mendes;20.64276885043263;Não significativo;1;0.345
+2101350;Bacurituba;18.93536121673004;Não significativo;2;0.3489
+2109205;Presidente Juscelino;16.90533015115354;Não significativo;2;0.3541
+2109304;Presidente Vargas;17.437722419928825;Não significativo;3;0.355
+2101772;Bela Vista do Maranhão;21.662216288384517;Não significativo;1;0.356
+2109502;Riachão;22.884204094103268;Não significativo;1;0.3584
+2109403;Primeira Cruz;21.107580571947345;Não significativo;4;0.3625
+2110856;São Francisco do Brejão;20.40581929555896;Não significativo;4;0.3651
+2106003;Lima Campos;19.88577362409138;Não significativo;2;0.3667
+2101608;Barra do Corda;22.331636485020447;Não significativo;1;0.3682
+2111631;São Raimundo do Doca Bezerra;19.30977814297453;Não significativo;3;0.3713
+2102200;Buriti;17.633857005450466;Não significativo;3;0.3806
+2104305;Godofredo Viana;23.942208462332303;Não significativo;1;0.3809
+2105005;Humberto de Campos;17.167438782263403;Não significativo;3;0.3821
+2111029;São João do Carú;21.92982456140351;Não significativo;1;0.3824
+2112274;Tufilândia;19.82323232323232;Não significativo;2;0.3837
+2102101;Brejo;18.83083946233832;Não significativo;2;0.3911
+2102903;Carutapera;19.034005416792056;Não significativo;2;0.3924
+2102325;Buriticupu;18.44385204931689;Não significativo;2;0.3948
+2106409;Mata Roma;22.053418279833373;Não significativo;4;0.3966
+2105963;Lagoa Grande do Maranhão;16.126303918804624;Não significativo;2;0.3966
+2106359;Marajá do Sena;24.23822714681441;Não significativo;4;0.3983
+2100501;Alto Parnaíba;16.191181919229344;Não significativo;3;0.403
+2108256;Pedro do Rosário;19.13370998116761;Não significativo;2;0.4048
+2108504;Pindaré Mirim;18.58242014455584;Não significativo;2;0.4136
+2105104;Icatu;19.593998234774933;Não significativo;2;0.4141
+2112605;Urbano Santos;20.954728821156436;Não significativo;1;0.4172
+2100956;Arame;18.857742467396196;Não significativo;3;0.4222
+2112407;Turiaçu;17.955837630569878;Não significativo;2;0.4276
+2111508;São Mateus do Maranhão;20.0;Não significativo;2;0.4311
+2105476;Jenipapo dos Vieiras;26.495132127955493;Não significativo;1;0.4365
+2101400;Balsas;20.84799731858556;Não significativo;1;0.4367
+2107308;Nova Iorque;14.285714285714286;Não significativo;2;0.4417
+2101103;Axixá;22.909450766947057;Não significativo;1;0.4422
+2104099;Formosa da Serra Negra;22.310874704491727;Não significativo;4;0.4426
+2106805;Mirinzal;21.40118508191007;Não significativo;1;0.4471
+2114007;Zé Doca;20.98874699709192;Não significativo;1;0.4565
+2103158;Centro do Guilherme;17.964505613908003;Não significativo;3;0.4633
+2110500;São Bento;24.57836281365693;Não significativo;1;0.4646
+2104107;Fortaleza dos Nogueiras;23.068513119533527;Não significativo;1;0.466
+2109700;Sambaíba;23.91826923076923;Não significativo;4;0.4684
+2112001;Tasso Fragoso;18.51679104477612;Não significativo;2;0.4717
+2102408;Cajapió;16.477732793522268;Não significativo;3;0.4759
+2111904;Sucupira do Norte;17.819905213270143;Não significativo;2;0.4777
+2105302;Imperatriz;18.235696375655344;Não significativo;3;0.4777
+2112456;Turilândia;17.84832451499118;Não significativo;2;0.4868
+2109601;Rosário;17.863534675615213;Não significativo;3;0.4912
+2100055;Açailândia;18.71830336560627;Não significativo;3;0.492
+2110658;São Domingos do Azeitão;19.81132075471698;Não significativo;2;0.4926
+2106706;Mirador;20.983701979045403;Não significativo;4;0.4937
+2102002;Bom Jardim;20.056764427625357;Não significativo;2;0.4938
+2103703;Cururupu;17.060367454068242;Não significativo;3;0.4944
+2100477;Alto Alegre do Pindaré;21.353771437243893;Não significativo;4;0.4976
