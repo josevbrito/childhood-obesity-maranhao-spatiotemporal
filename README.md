@@ -1,5 +1,27 @@
-
 <div align="center">
+
+# 🗺️ Excesso de Peso em Crianças e Adolescentes no Maranhão
+### Uma análise espaço-temporal de 9,6 milhões de registros da Atenção Primária, 2014–2023
+
+<p>
+  <a href="README.md"><img alt="Português" src="https://img.shields.io/badge/lang-Portugu%C3%AAs-1F6FEB?style=for-the-badge"></a>
+  <a href="README.en.md"><img alt="English" src="https://img.shields.io/badge/lang-English-555555?style=for-the-badge"></a>
+</p>
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white">
+  <img alt="Status" src="https://img.shields.io/badge/status-completo-success">
+  <img alt="Registros" src="https://img.shields.io/badge/registros-9%2C609%2C650-informational">
+  <img alt="Municípios" src="https://img.shields.io/badge/munic%C3%ADpios-217-informational">
+  <img alt="Dados" src="https://img.shields.io/badge/dados-SISVAN%20%2F%20SUS-005A9C">
+  <img alt="Reprodutível" src="https://img.shields.io/badge/semente-42%20%7C%209999%20perms-blueviolet">
+</p>
+
+**Estudo ecológico de série temporal · II EANAPS 2026 · Eixo 2 — Vigilância Alimentar e Nutricional**
+
+<img src="resultados/mapa_lisa_2023_regionais.png" width="460" alt="Aglomerados LISA de excesso de peso infantil, Maranhão, 2023">
+
+</div>
 
 ---
 
@@ -44,6 +66,28 @@ contíguos específicos, em vez de se espalhar de forma homogênea.
 ## Figuras
 
 <div align="center">
+
+<img src="resultados/tendencia_estadual.png" width="720" alt="Tendência temporal estadual por faixa etária e sexo, 2014–2023">
+
+*Tendência estadual, 2014–2023. Note o cruzamento das curvas de adolescentes (laranja) e
+crianças (azul) por volta de 2017–2018, e a descontinuidade de 2020. As definições
+conservadora e ampla estão ambas plotadas.*
+
+<br>
+
+| Prevalência, 2023 | Aglomerados LISA, 2023 |
+|:---:|:---:|
+| <img src="resultados/mapa_prevalencia_2023.png" width="330" alt="Coroplético da prevalência de excesso de peso por município, 2023"> | <img src="resultados/mapa_lisa_2023.png" width="330" alt="Mapa de aglomerados LISA por município, 2023"> |
+| Coroplético municipal | Aglomerados Alto-Alto / Baixo-Baixo |
+
+<br>
+
+<img src="resultados/mapa_prevalencia_2023_regionais.png" width="430" alt="Prevalência municipal com sobreposição das regionais de saúde, 2023">
+
+*Cada mapa também é gerado com as sobreposições de regionais e macrorregiões de saúde — veja
+[`resultados/`](resultados/).*
+
+</div>
 
 ## ⚠️ Uma armadilha metodológica que vale conhecer
 
@@ -174,3 +218,11 @@ Utiliza exclusivamente dados secundários públicos, agregados e não identific�
 ---
 
 <div align="center">
+
+**José Victor Brito Costa**
+Secretaria de Estado da Saúde do Maranhão (SES-MA) · Universidade Federal do Maranhão (UFMA)
+
+Submetido ao **II EANAPS** — Eixo 2, Vigilância Alimentar e Nutricional
+Resumo completo em [`resumo/`](resumo/)
+
+</div>
